@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07182c">
+<title>HORUS | Login & Roles Test</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:#07182c;color:#f4f7fb;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;display:grid;place-items:center;padding:20px}
+main{width:min(100%,440px)}.brand{text-align:center;margin-bottom:20px}.brand b{display:block;color:#d5ad59;font:700 32px Georgia,serif;letter-spacing:3px}.brand small{color:#a9bdd1}
+.card{background:#102744;border:1px solid #29496d;border-radius:16px;padding:24px;box-shadow:0 14px 34px #0005}h1{font-size:22px;margin:0 0 5px}p{color:#b4c5d6;margin:0 0 18px;font-size:14px}
+label{display:block;margin:14px 0 6px;font-weight:600}input{width:100%;padding:13px;border-radius:9px;border:1px solid #365777;background:#07182c;color:white;font:inherit;direction:ltr;text-align:left}
+button{width:100%;border:0;border-radius:9px;padding:13px;margin-top:18px;background:#d5ad59;color:#10223a;font-weight:800;font-size:16px}button:disabled{opacity:.6}
+.msg{display:none;margin-top:14px;padding:12px;border-radius:9px;font-size:14px;overflow-wrap:anywhere}.error{display:block;background:#4a2028;color:#ffd9dd}.ok{display:block;background:#123e36;color:#d6fff0}
+#result{display:none}.role{font-size:25px;color:#e3bd6d;font-weight:800;margin:8px 0}.ltr{direction:ltr;text-align:left;overflow-wrap:anywhere;font-size:12px;color:#b4c5d6}.note{font-size:12px;color:#9db1c6;text-align:center;margin-top:15px}
+</style>
+</head>
+<body>
+<main>
+<div class="brand"><b>⚓ HORUS</b><small>ABU GHOUSON PORT · LOGIN TEST</small></div>
+<section class="card" id="login">
+<h1>تسجيل الدخول</h1><p>اختبار دخول حساب المدير أو الموظف وعرض الدور المسجل في قاعدة البيانات.</p>
+<form id="form">
+<label for="email">البريد الإلكتروني</label>
+<input id="email" type="email" autocomplete="username" required value="sedik220@gmail.com">
+<label for="password">كلمة المرور</label>
+<input id="password" type="password" autocomplete="current-password" required>
+<button id="submit" type="submit">دخول</button>
+</form><div id="loginMsg" class="msg" role="status"></div>
+</section>
+<section class="card" id="result">
+<h1>نتيجة تسجيل الدخول</h1><div class="role" id="role"></div>
+<div class="ltr" id="details"></div><div id="profileMsg" class="msg"></div>
+<button id="logout" type="button">تسجيل الخروج</button>
+</section>
+<div class="note">صفحة اختبار مستقلة — لا تعدّل بيانات السفن أو العمليات.</div>
+</main>
+<script>
+const SUPABASE_URL="https://encbezuywmqjejzphymj.supabase.co";
+const SUPABASE_KEY="sb_publishable_ZObAW-ByDpc5PyvzzZY0Uw_MPcKnBBG";
+const $=id=>document.getElementById(id);
+function message(el,text,kind){el.textContent=text;el.className="msg "+kind}
+let session=null;
+$("form").addEventListener("submit",async e=>{
+ e.preventDefault();$("loginMsg").className="msg";$("submit").disabled=true;$("submit").textContent="جارٍ التحقق…";
+ try{
+  const authRes=await fetch(SUPABASE_URL+"/auth/v1/token?grant_type=password",{method:"POST",headers:{"Content-Type":"application/json","apikey":SUPABASE_KEY},body:JSON.stringify({email:$("email").value.trim(),password:$("password").value})});
+  const auth=await authRes.json();
+  if(!authRes.ok)throw new Error(auth.msg||auth.message||auth.error_description||"تعذر تسجيل الدخول. راجع بيانات الحساب.");
+  session=auth;
+  const pRes=await fetch(SUPABASE_URL+"/rest/v1/horus_user_profiles?select=id,email,role&id=eq."+encodeURIComponent(auth.user.id),{headers:{"apikey":SUPABASE_KEY,"Authorization":"Bearer "+auth.access_token,"Accept":"application/json"}});
+  const profiles=await pRes.json();
+  $("login").style.display="none";$("result").style.display="block";$("details").textContent=(auth.user.email||"")+" · "+auth.user.id;
+  if(!pRes.ok){$("role").textContent="تعذر قراءة الدور";message($("profileMsg"),"تم تسجيل الدخول لكن قاعدة البيانات رفضت قراءة ملف الصلاحيات: "+(profiles.message||pRes.status),"error");}
+  else if(!profiles.length){$("role").textContent="لا يوجد دور مسجل";message($("profileMsg"),"الحساب دخل بنجاح لكن لا يوجد سجل له في horus_user_profiles. لا تمنحه صلاحيات قبل إضافة الدور.","error");}
+  else{
+   const role=profiles[0].role;
+   $("role").textContent=role==="admin"?"مدير النظام (ADMIN)":role==="employee"?"موظف (EMPLOYEE)":"دور غير معروف: "+role;
+   message($("profileMsg"),role==="admin"?"تم تأكيد دور المدير في قاعدة البيانات.":role==="employee"?"تم تأكيد دور الموظف في قاعدة البيانات.":"تم العثور على الحساب لكن قيمة الدور غير متوقعة.","ok");
+  }
+ }catch(err){message($("loginMsg"),"فشل الدخول: "+err.message,"error");}
+ finally{$("submit").disabled=false;$("submit").textContent="دخول";}
+});
+$("logout").addEventListener("click",async()=>{
+ try{if(session?.access_token)await fetch(SUPABASE_URL+"/auth/v1/logout",{method:"POST",headers:{"apikey":SUPABASE_KEY,"Authorization":"Bearer "+session.access_token}})}catch(e){}
+ session=null;$("password").value="";$("result").style.display="none";$("login").style.display="block";$("loginMsg").className="msg";
+});
+</script>
+</body></html>
