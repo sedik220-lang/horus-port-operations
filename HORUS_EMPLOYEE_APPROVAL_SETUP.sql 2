@@ -1,0 +1,42 @@
+-- HORUS employee self-registration + owner approval
+-- Run once in Supabase SQL Editor for encbezuywmqjejzphymj.
+-- Keeps the existing horus_user_profiles(id,email,role) structure.
+
+begin;
+
+alter table public.horus_user_profiles
+  add column if not exists approved boolean not null default false;
+
+-- Existing accounts are retained as active. New signups will be pending.
+update public.horus_user_profiles
+set approved = true;
+
+-- New Auth users always receive employee role and remain pending.
+create or replace function public.horus_handle_new_user()
+returns trigger
+language plpgsql
+security definer
+set search_path = public
+as $$
+begin
+  insert into public.horus_user_profiles(id,email,role,approved)
+  values (new.id, coalesce(new.email,''), 'employee', false)
+  on conflict (id) do update
+    set email = excluded.email;
+  return new;
+end;
+$$;
+
+-- Keep the existing trigger name; replace its function only.
+ drop trigger if exists horus_on_auth_user_created on auth.users;
+create trigger horus_on_auth_user_created
+after insert on auth.users
+for each row execute function public.horus_handle_new_user();
+
+-- The existing profile RLS setup must already provide:
+-- SELECT self or admin; UPDATE only admin; function horus_is_admin().
+-- This migration intentionally does not replace existing policies.
+
+grant select, update on public.horus_user_profiles to authenticated;
+
+commit;
