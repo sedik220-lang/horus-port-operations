@@ -1,0 +1,860 @@
+{
+  "product": "HORUS Abu Ghuoson Port",
+  "version": 1,
+  "exportedAt": "2026-12-01T06:22:48.989Z",
+  "data": {
+    "archive": [
+      {
+        "id": "legacy-2025-1",
+        "year": "2025",
+        "no": 1,
+        "date": "2024-12-24",
+        "sourceDate": "24/12/2024",
+        "vessel": "BULK KING",
+        "quantity": 44000,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "legacy-2025-2",
+        "year": "2025",
+        "no": 2,
+        "date": "2025-01-04",
+        "sourceDate": "45748",
+        "vessel": "MOON LIT",
+        "quantity": 29650,
+        "notes": "",
+        "review": "",
+        "dateWas": "2025-04-01"
+      },
+      {
+        "id": "legacy-2025-3",
+        "year": "2025",
+        "no": 3,
+        "date": "2025-02-02",
+        "sourceDate": "2//2/2025",
+        "vessel": "NAFISA  JAHAN",
+        "quantity": 51216,
+        "notes": "",
+        "review": "تم الاحتفاظ بالتاريخ الأصلي ويحتاج مراجعة",
+        "dateWas": ""
+      },
+      {
+        "id": "legacy-2025-4",
+        "year": "2025",
+        "no": 4,
+        "date": "2025-03-18",
+        "sourceDate": "18/3/2025",
+        "vessel": "FANTASIA",
+        "quantity": 46170,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "legacy-2025-5",
+        "year": "2025",
+        "no": 5,
+        "date": "2025-04-28",
+        "sourceDate": "28/4/2025",
+        "vessel": "EASTERN MERSY",
+        "quantity": 52000,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "legacy-2025-6",
+        "year": "2025",
+        "no": 6,
+        "date": "2025-05-05",
+        "sourceDate": "45782",
+        "vessel": "MS MARIA",
+        "quantity": 21000,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "legacy-2025-7",
+        "year": "2025",
+        "no": 7,
+        "date": "2025-02-23",
+        "sourceDate": "23/2/2025",
+        "vessel": "AG VALIANT",
+        "quantity": 23630,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "legacy-2025-8",
+        "year": "2025",
+        "no": 8,
+        "date": "2025-05-25",
+        "sourceDate": "25/5/2025",
+        "vessel": "LIDA CHANG",
+        "quantity": 48000,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "legacy-2025-9",
+        "year": "2025",
+        "no": 9,
+        "date": "2025-07-01",
+        "sourceDate": "45664",
+        "vessel": "TORRES M",
+        "quantity": 33000,
+        "notes": "",
+        "review": "",
+        "dateWas": "2025-01-07"
+      },
+      {
+        "id": "legacy-2025-10",
+        "year": "2025",
+        "no": 10,
+        "date": "2025-08-03",
+        "sourceDate": "45724",
+        "vessel": "DEINZ ID",
+        "quantity": 26700,
+        "notes": "",
+        "review": "",
+        "dateWas": "2025-03-08"
+      },
+      {
+        "id": "legacy-2025-11",
+        "year": "2025",
+        "no": 11,
+        "date": "2025-08-30",
+        "sourceDate": "30/8/2025",
+        "vessel": "VIET THIN",
+        "quantity": 50600,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "legacy-2025-12",
+        "year": "2025",
+        "no": 12,
+        "date": "2025-04-17",
+        "sourceDate": "17/4/2025",
+        "vessel": "BOS COSTA",
+        "quantity": 28000,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "legacy-2025-13",
+        "year": "2025",
+        "no": 13,
+        "date": "2025-09-22",
+        "sourceDate": "22/9/2025",
+        "vessel": "CHANG HONG AN",
+        "quantity": 50050,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "legacy-2025-14",
+        "year": "2025",
+        "no": 14,
+        "date": "2025-09-03",
+        "sourceDate": "45725",
+        "vessel": "GALEMOR",
+        "quantity": 23300,
+        "notes": "",
+        "review": "",
+        "dateWas": "2025-03-09"
+      },
+      {
+        "id": "legacy-2025-15",
+        "year": "2025",
+        "no": 15,
+        "date": "2025-09-08",
+        "sourceDate": "45878",
+        "vessel": "AG VALIANT",
+        "quantity": 23300,
+        "notes": "",
+        "review": "",
+        "dateWas": "2025-08-09"
+      },
+      {
+        "id": "legacy-2025-16",
+        "year": "2025",
+        "no": 16,
+        "date": "2025-09-30",
+        "sourceDate": "30/9/2025",
+        "vessel": "AE URANY",
+        "quantity": 49500,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "legacy-2025-17",
+        "year": "2025",
+        "no": 17,
+        "date": "2025-10-05",
+        "sourceDate": "45787",
+        "vessel": "NEW LIBERTY",
+        "quantity": 28300,
+        "notes": "",
+        "review": "",
+        "dateWas": "2025-05-10"
+      },
+      {
+        "id": "legacy-2025-18",
+        "year": "2025",
+        "no": 18,
+        "date": "2025-10-08",
+        "sourceDate": "45879",
+        "vessel": "HONG XI OCEAN",
+        "quantity": 31900,
+        "notes": "",
+        "review": "",
+        "dateWas": "2025-08-10"
+      },
+      {
+        "id": "legacy-2025-19",
+        "year": "2025",
+        "no": 19,
+        "date": "2025-10-13",
+        "sourceDate": "13/10/2025",
+        "vessel": "FORZA ROMA",
+        "quantity": 30000,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "legacy-2025-20",
+        "year": "2025",
+        "no": 20,
+        "date": "2025-10-15",
+        "sourceDate": "15/10/2025",
+        "vessel": "LUCKY GATE",
+        "quantity": 24100,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "legacy-2025-21",
+        "year": "2025",
+        "no": 21,
+        "date": "2025-10-23",
+        "sourceDate": "23/10/2025",
+        "vessel": "DSM FERRO",
+        "quantity": 48900,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "legacy-2025-22",
+        "year": "2025",
+        "no": 22,
+        "date": "2025-10-28",
+        "sourceDate": "28/10/2025",
+        "vessel": "FAROUK M",
+        "quantity": 47000,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "legacy-2025-23",
+        "year": "2025",
+        "no": 23,
+        "date": "2025-10-31",
+        "sourceDate": "31/10/2025",
+        "vessel": "PRINCESS FAYZA",
+        "quantity": 28200,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "legacy-2025-24",
+        "year": "2025",
+        "no": 24,
+        "date": "2025-11-07",
+        "sourceDate": "45849",
+        "vessel": "ABDULLAH",
+        "quantity": 52476,
+        "notes": "",
+        "review": "",
+        "dateWas": "2025-07-11"
+      },
+      {
+        "id": "legacy-2025-25",
+        "year": "2025",
+        "no": 25,
+        "date": "2025-11-19",
+        "sourceDate": "19/11/2025",
+        "vessel": "AG VALOR",
+        "quantity": 27500,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "legacy-2025-26",
+        "year": "2025",
+        "no": 26,
+        "date": "2025-12-04",
+        "sourceDate": "45759",
+        "vessel": "SULTAN",
+        "quantity": 25000,
+        "notes": "",
+        "review": "",
+        "dateWas": "2025-04-12"
+      },
+      {
+        "id": "legacy-2025-27",
+        "year": "2025",
+        "no": 27,
+        "date": "2025-12-16",
+        "sourceDate": "16/12/2025",
+        "vessel": "LUCENT",
+        "quantity": 45500,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "legacy-2025-28",
+        "year": "2025",
+        "no": 28,
+        "date": "2025-12-21",
+        "sourceDate": "21/12/2025",
+        "vessel": "HEILAN BRIGHT",
+        "quantity": 44000,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "legacy-2025-29",
+        "year": "2025",
+        "no": 29,
+        "date": "2025-12-24",
+        "sourceDate": "24/12/2025",
+        "vessel": "MOONLIT",
+        "quantity": 29600,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "legacy-2025-30",
+        "year": "2025",
+        "no": 30,
+        "date": "2025-12-29",
+        "sourceDate": "29/12/2025",
+        "vessel": "DOLPHIN 103",
+        "quantity": 21200,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "legacy-2026-1",
+        "year": "2026",
+        "no": 1,
+        "date": "2026-01-07",
+        "sourceDate": "46235",
+        "vessel": "TBC BADRINATH",
+        "quantity": 30000,
+        "notes": "",
+        "review": "",
+        "dateWas": "2026-08-01"
+      },
+      {
+        "id": "legacy-2026-2",
+        "year": "2026",
+        "no": 2,
+        "date": "2026-01-12",
+        "sourceDate": "46357",
+        "vessel": "LADY ILEEN",
+        "quantity": 27500,
+        "notes": "",
+        "review": "",
+        "dateWas": "2026-12-01"
+      },
+      {
+        "id": "legacy-2026-3",
+        "year": "2026",
+        "no": 3,
+        "date": "2026-01-20",
+        "sourceDate": "20/1/2026",
+        "vessel": "LILA CUMBERLAND",
+        "quantity": 49700,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "legacy-2026-4",
+        "year": "2026",
+        "no": 4,
+        "date": "2026-01-25",
+        "sourceDate": "25/1/2026",
+        "vessel": "HAI JIN",
+        "quantity": 50400,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "legacy-2026-5",
+        "year": "2026",
+        "no": 5,
+        "date": "2026-01-31",
+        "sourceDate": "31/1/2026",
+        "vessel": "SUPER TOMIYASU",
+        "quantity": 52000,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "legacy-2026-6",
+        "year": "2026",
+        "no": 6,
+        "date": "2026-02-05",
+        "sourceDate": "46144",
+        "vessel": "ANNA MATE",
+        "quantity": 45000,
+        "notes": "",
+        "review": "",
+        "dateWas": "2026-05-02"
+      },
+      {
+        "id": "legacy-2026-7",
+        "year": "2026",
+        "no": 7,
+        "date": "2026-02-10",
+        "sourceDate": "46267",
+        "vessel": "XIN HAI TONG 28",
+        "quantity": 49500,
+        "notes": "",
+        "review": "",
+        "dateWas": "2026-09-02"
+      },
+      {
+        "id": "legacy-2026-8",
+        "year": "2026",
+        "no": 8,
+        "date": "2026-02-13",
+        "sourceDate": "46328",
+        "vessel": "JAOHAR UK",
+        "quantity": 26800,
+        "notes": "",
+        "review": "",
+        "dateWas": "2026-11-02"
+      },
+      {
+        "id": "legacy-2026-9",
+        "year": "2026",
+        "no": 9,
+        "date": "2026-02-14",
+        "sourceDate": "14/2/2026",
+        "vessel": "GUO DIAN 7",
+        "quantity": 29000,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "legacy-2026-10",
+        "year": "2026",
+        "no": 10,
+        "date": "2026-03-03",
+        "sourceDate": "46084",
+        "vessel": "ZHONG SHAN MEN",
+        "quantity": 49500,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "legacy-2026-11",
+        "year": "2026",
+        "no": 11,
+        "date": "2026-03-09",
+        "sourceDate": "46268",
+        "vessel": "FUTURE ID",
+        "quantity": 27500,
+        "notes": "",
+        "review": "",
+        "dateWas": "2026-09-03"
+      },
+      {
+        "id": "legacy-2026-12",
+        "year": "2026",
+        "no": 12,
+        "date": "2026-03-16",
+        "sourceDate": "16/3/2026",
+        "vessel": "ALI M",
+        "quantity": 45500,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "legacy-2026-13",
+        "year": "2026",
+        "no": 13,
+        "date": "2026-03-25",
+        "sourceDate": "25/3/2026",
+        "vessel": "HEILAN AROMA",
+        "quantity": 49500,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "legacy-2026-14",
+        "year": "2026",
+        "no": 14,
+        "date": "2026-04-08",
+        "sourceDate": "46238",
+        "vessel": "YONG XING",
+        "quantity": 49550,
+        "notes": "",
+        "review": "",
+        "dateWas": "2026-08-04"
+      },
+      {
+        "id": "legacy-2026-15",
+        "year": "2026",
+        "no": 15,
+        "date": "2026-04-13",
+        "sourceDate": "13/4/2026",
+        "vessel": "GUO QIAN 8",
+        "quantity": 55000,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "legacy-2026-16",
+        "year": "2026",
+        "no": 16,
+        "date": "2026-04-21",
+        "sourceDate": "21/4/2026",
+        "vessel": "AKSON MEISA",
+        "quantity": 55300,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "legacy-2026-17",
+        "year": "2026",
+        "no": 17,
+        "date": "2026-04-28",
+        "sourceDate": "28/4/2026",
+        "vessel": "TAI XING",
+        "quantity": 49000,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "legacy-2026-18",
+        "year": "2026",
+        "no": 18,
+        "date": "2026-05-08",
+        "sourceDate": "46239",
+        "vessel": "OCEAN WISDOM",
+        "quantity": 49500,
+        "notes": "",
+        "review": "",
+        "dateWas": "2026-08-05"
+      },
+      {
+        "id": "legacy-2026-19",
+        "year": "2026",
+        "no": 19,
+        "date": "2026-05-14",
+        "sourceDate": "14/5/2026",
+        "vessel": "OCEANA SKY",
+        "quantity": 49900,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "legacy-2026-20",
+        "year": "2026",
+        "no": 20,
+        "date": "2026-05-14",
+        "sourceDate": "14/5/2026",
+        "vessel": "AG VALIANT",
+        "quantity": 23300,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "legacy-2026-21",
+        "year": "2026",
+        "no": 21,
+        "date": "2026-05-19",
+        "sourceDate": "19/5/2026",
+        "vessel": "LIBRA",
+        "quantity": 23000,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "legacy-2026-22",
+        "year": "2026",
+        "no": 22,
+        "date": "2026-06-02",
+        "sourceDate": "46059",
+        "vessel": "NEW SPIRIT",
+        "quantity": 28400,
+        "notes": "",
+        "review": "",
+        "dateWas": "2026-02-06"
+      },
+      {
+        "id": "legacy-2026-23",
+        "year": "2026",
+        "no": 23,
+        "date": "2026-06-18",
+        "sourceDate": "18/6/2026",
+        "vessel": "JAOHAR UK",
+        "quantity": 25700,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "legacy-2026-24",
+        "year": "2026",
+        "no": 24,
+        "date": "2026-07-16",
+        "sourceDate": "16/7/2026",
+        "vessel": "HEILAN BRIGHT",
+        "quantity": 51000,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "legacy-2026-25",
+        "year": "2026",
+        "no": 25,
+        "date": "2026-07-27",
+        "sourceDate": "27/7/2026",
+        "vessel": "TAN BINH 345",
+        "quantity": 35750,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "legacy-2026-26",
+        "year": "2026",
+        "no": 26,
+        "date": "2026-08-01",
+        "sourceDate": "46030",
+        "vessel": "W HUANG PU",
+        "quantity": 32000,
+        "notes": "",
+        "review": "",
+        "quantityWas": 32200,
+        "dateWas": "2026-01-08"
+      },
+      {
+        "id": "legacy-2026-27",
+        "year": "2026",
+        "no": 27,
+        "date": "2026-08-17",
+        "sourceDate": "13/8/2026",
+        "vessel": "SWORD LION",
+        "quantity": 27000,
+        "notes": "",
+        "review": "",
+        "dateWas": "2026-08-13"
+      },
+      {
+        "id": "xl-1m84t6jwevzgr",
+        "year": "2026",
+        "no": 28,
+        "date": "2026-08-24",
+        "sourceDate": "24/8/2026",
+        "vessel": "AKJI HERITAGE",
+        "quantity": 51600,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "xl-7yx75k104bjhw",
+        "year": "2026",
+        "no": 29,
+        "date": "2026-09-08",
+        "sourceDate": "",
+        "vessel": "AMETHYST",
+        "quantity": 48000,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "xl-w075eg177ohqc",
+        "year": "2026",
+        "no": 30,
+        "date": "2026-09-13",
+        "sourceDate": "13/9/2026",
+        "vessel": "PROFFESOR WENGER",
+        "quantity": 25800,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "xl-1gml4a71cc7297",
+        "year": "2026",
+        "no": 31,
+        "date": "2026-09-16",
+        "sourceDate": "16/9/2026",
+        "vessel": "SUPER RICE",
+        "quantity": 52850,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "xl-9y0tne1805o0a",
+        "year": "2026",
+        "no": 32,
+        "date": "2026-09-22",
+        "sourceDate": "22/9/2026",
+        "vessel": "FORTUNELIT",
+        "quantity": 33700,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "xl-l6buyqug0b4",
+        "year": "2026",
+        "no": 33,
+        "date": "2026-10-01",
+        "sourceDate": "",
+        "vessel": "ADAMAS",
+        "quantity": 31600,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "xl-lom3mg1u200q4",
+        "year": "2026",
+        "no": 34,
+        "date": "2026-10-08",
+        "sourceDate": "",
+        "vessel": "CHANG HANG",
+        "quantity": 47300,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "xl-xiolg21fkx7lc",
+        "year": "2026",
+        "no": 35,
+        "date": "2026-10-12",
+        "sourceDate": "",
+        "vessel": "DATO FORTUNE",
+        "quantity": 50900,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "xl-o1ws60oq8hhk",
+        "year": "2026",
+        "no": 36,
+        "date": "2026-10-18",
+        "sourceDate": "18/10/2026",
+        "vessel": "NJ CALLISTO",
+        "quantity": 31500,
+        "notes": "",
+        "review": ""
+      },
+      {
+        "id": "xl-3y4up9112h8rx",
+        "year": "2026",
+        "no": 37,
+        "date": "2026-11-01",
+        "sourceDate": "01//11/2026",
+        "vessel": "FX XINRONG",
+        "quantity": 51590,
+        "notes": "",
+        "review": ""
+      }
+    ],
+    "vessels": [
+      {
+        "id": "vessel-9446726",
+        "name": "CHANG SHEN HAI",
+        "imo": "9446726",
+        "flag": "CHINA",
+        "type": "BULK CARRIER",
+        "gt": "32987",
+        "nt": "19216",
+        "loa": "189.99",
+        "beam": "32.26",
+        "depth": "18.00",
+        "callSign": "BOTO9",
+        "mmsi": "414560000",
+        "built": "2010-10-18",
+        "registry": "SHANGHAI",
+        "owner": "SHANGHAI HUATAI SHIPPING CO., LTD.",
+        "agent": "",
+        "status": "ملف مستندات مستلم",
+        "notes": "مصدر البيانات: Ship's Particulars وRegistry وCrew List وPre-Stowage Plan المرفقة."
+      }
+    ],
+    "documents": [
+      {
+        "name": "Crew List",
+        "file": "crewlist.pdf",
+        "vessel": "CHANG SHEN HAI"
+      },
+      {
+        "name": "Pre-Stowage Plan",
+        "file": "Pre-Stowage Plan - CHANGSHENHAI - V2605-51230-2.pdf",
+        "vessel": "CHANG SHEN HAI"
+      },
+      {
+        "name": "Ports of Call",
+        "file": "PORTS OF CALL.pdf",
+        "vessel": "CHANG SHEN HAI"
+      },
+      {
+        "name": "Registry Certificate",
+        "file": "REGISTRY20240909-20290908.pdf",
+        "vessel": "CHANG SHEN HAI"
+      },
+      {
+        "name": "Ship's Particulars",
+        "file": "SHIP'S PARTICULARS(new).pdf",
+        "vessel": "CHANG SHEN HAI"
+      }
+    ],
+    "holds": [
+      {
+        "hold": "No.1",
+        "planned": 10000,
+        "sourcePercent": "71%"
+      },
+      {
+        "hold": "No.2",
+        "planned": 11000,
+        "sourcePercent": "66.0%"
+      },
+      {
+        "hold": "No.3",
+        "planned": 9230,
+        "sourcePercent": "58.30%"
+      },
+      {
+        "hold": "No.4",
+        "planned": 11000,
+        "sourcePercent": "66.0%"
+      },
+      {
+        "hold": "No.5",
+        "planned": 10000,
+        "sourcePercent": "68.6%"
+      }
+    ],
+    "movements": [
+      {
+        "id": "movement-chang-shen-hai-2026-11-27-1300",
+        "vessel": "CHANG SHEN HAI",
+        "imo": "9446726",
+        "date": "2026-11-27",
+        "pilotBoarding": "13:00",
+        "movement": "INWARD",
+        "destination": "Berth No. 1",
+        "status": "PILOT ON BOARD – INBOUND",
+        "notes": "Pilot boarded at 13:00 for inward movement to Berth No. 1. Actual all-fast / berthing time not yet recorded."
+      }
+    ],
+    "customDocs": [],
+    "berthSchedule": [],
+    "laytimeRecords": []
+  }
+}
